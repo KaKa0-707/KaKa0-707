@@ -1,16 +1,21 @@
-## Hi there 👋
+👋 Olá! Eu sou Kuan Daniel
 
-<!--
-**KaKa0-707/KaKa0-707** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Tenho 19 anos e sou estudante de Informática no SENAI.
 
-Here are some ideas to get you started:
+🚀 Estou iniciando minha jornada no mundo da tecnologia, aprendendo e desenvolvendo minhas habilidades na área de programação e informática.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧑‍💻 Sobre mim
+🎂 19 anos
+📚 Estudante de Informática no SENAI
+💡 Interessado em tecnologia e programação
+🌱 Sempre buscando aprender coisas novas
+🎯 Focado em evoluir e desenvolver minhas habilidades na área de TI
+🛠️ Tecnologias e conhecimentos
+💻 Informática
+🌐 Tecnologia
+📚 Aprendendo programação
+📫 Contato
+
+Vamos nos conectar e compartilhar conhecimentos!
+
+⭐ "Todo especialista já foi um iniciante. O importante é nunca parar de aprender!"
